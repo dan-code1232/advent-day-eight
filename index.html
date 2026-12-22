@@ -1,25 +1,110 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Audio Visualiser</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #1A0D0A;
+            color: #F5E6D3;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            font-size: 36px;
+            letter-spacing: 2px;
+            margin-bottom: 35px;
+            color: #F4C095;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            background-color: #291813;
+            padding: 35px;
+            border-radius: 18px;
+            border: 1px solid #59382C;
+            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+        }
+
+        input[type="file"] {
+            background-color: #3B241C;
+            color: #F5E6D3;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid #80543E;
+            max-width: 100%;
+            cursor: pointer;
+        }
+
+        input[type="file"]::file-selector-button {
+            background-color: #C47B50;
+            color: #1A0D0A;
+            border: none;
+            padding: 9px 15px;
+            border-radius: 6px;
+            margin-right: 12px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        input[type="file"]::file-selector-button:hover {
+            background-color: #E5A477;
+        }
+
+        audio {
+            width: min(500px, 100%);
+            margin: 15px 0;
+        }
+
+        canvas {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin: 25px auto 0;
+            background-color: #1A0D0A;
+            border: 1px solid #80543E;
+            border-radius: 12px;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 20px 10px;
+            }
+
+            .container {
+                padding: 20px 10px;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
     <h1>Audio Visualiser</h1>
 
-    <input type="file" id="file" accept="audio/*">
+    <div class="container">
 
-    <br><br>
+        <input type="file" id="file" accept="audio/*">
 
-    <audio id="audio" src="default.wav" controls></audio>
+        <br><br>
 
-    <br><br>
+        <audio id="audio" src="default.wav" controls></audio>
 
-    <canvas id="canvas" width="1000" height="400"></canvas>
-
-    <script src="script.js"></script>
-
-</body>
-</html>
+        <canvas id="canvas" width="1000" height="400
+        </html>
